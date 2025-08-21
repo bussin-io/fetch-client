@@ -27,11 +27,11 @@ jobs:
         with:
           version: ${{ github.event.inputs.version }}
 
-      - name: Validate non-prerelease input version targets FIXME:GIT_DEFAULT_BRANCH branch only
+      - name: Validate non-prerelease input version targets develop branch only
         run: |
           if [[ -z "${{ steps.validate_semver.outputs.prerelease }}" ]]; then
-            if [[ "${{ github.ref_name }}" != "FIXME:GIT_DEFAULT_BRANCH" ]]; then
-              echo "::error ::Non-prerelease versions must be released from 'FIXME:GIT_DEFAULT_BRANCH'."
+            if [[ "${{ github.ref_name }}" != "develop" ]]; then
+              echo "::error ::Non-prerelease versions must be released from 'develop'."
               exit 1
             fi
           fi

@@ -1,16 +1,22 @@
 {
-  "name": "@FIXME:PACKAGE_SCOPE/FIXME:PACKAGE_NAME",
+  "name": "@bussin/fetch-client",
   "version": "0.0.0",
-  "description": "FIXME:PACKAGE_DESCRIPTION",
+  "description": "A lightweight type-safe client built on Node's native fetch, designed for extensibility via a composable, Koa-style middleware chain.",
   "author": "wesley.thorsen@gmail.com",
   "license": "MIT",
   "private": false,
   "repository": {
     "type": "github",
-    "url": "https://github.com/FIXME:ORG_NAME/FIXME:PACKAGE_NAME"
+    "url": "https://github.com/bussin-io/fetch-client"
   },
   "keywords": [
-    "FIXME:PACKAGE_KEYWORDS"
+    "fetch",
+    "http",
+    "middleware",
+    "api",
+    "client",
+    "validation",
+    "logging"
   ],
   "files": [
     "dist-*/**"
@@ -55,6 +61,5 @@
     "typescript": "^5.7.3",
     "typescript-eslint": "^8.21.0"
   },
-  "dependencies": {
-  }
+  "dependencies": {}
 }
